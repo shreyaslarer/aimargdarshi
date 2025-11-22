@@ -1,0 +1,6 @@
+*.pkl
+*.pyc
+__pycache__/
+*.json
+venv/
+.env

@@ -1,43 +1,71 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# Dependencies
 node_modules/
+backend/node_modules/
+ml-service/venv/
+ml-service/__pycache__/
+*.pyc
+
+# Environment variables
+.env
+backend/.env
+.env.local
+.env.production
 
 # Expo
 .expo/
+.expo-shared/
 dist/
 web-build/
-expo-env.d.ts
 
 # Native
-.kotlin/
 *.orig.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.orig.*
+*.ipa
+*.apk
 
 # Metro
 .metro-health-check*
 
-# debug
+# Debug
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
 
-# macOS
+# OS
 .DS_Store
-*.pem
+Thumbs.db
 
-# local env files
-.env*.local
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# typescript
-*.tsbuildinfo
+# ML Models (if large)
+ml-service/*.pkl
+ml-service/*.joblib
+ml-service/models/*.pkl
 
-app-example
+# Temporary files
+*.tmp
+*.temp
+.cache/
 
-# generated native folders
-/ios
-/android
+# Build
+build/
+*.tgz
+
+# Testing
+coverage/
+.nyc_output/
+
+# Backup files
+*.backup
+*-old.*
